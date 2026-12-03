@@ -1,1 +1,1 @@
-![Profile Banner](./mikasa%20ackerman.jpg)
+<img src="mikasa%20ackerman_.jpg" alt="Profile Banner" width="100%">
