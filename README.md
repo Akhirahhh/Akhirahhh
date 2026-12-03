@@ -1,1 +1,1 @@
-<img src="mikasa%20ackerman_.jpg" alt="Profile Banner" width="100%">
+<img src="banner2.jpg" alt="Profile Banner" width="100%">
