@@ -1,1 +1,1 @@
-<img src="banner2.jpg" alt="Profile Banner" width="100%">
+<img src="banner3.jpg" alt="Profile Banner" width="100%">
